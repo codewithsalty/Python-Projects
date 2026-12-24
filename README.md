@@ -1,51 +1,33 @@
-# Python Projects Repository
+<p align="center"><img src="assets/readme/hero.svg" width="100%" alt="Python Projects: small scripts that do one job well"/></p>
 
-Welcome to the Python Projects Repository! This repository is a curated collection of Python projects, designed to be used, modified, and distributed freely. Whether you're just starting out with Python or you're an experienced developer, you'll find valuable resources and inspiration here.
+Short scripts you can read in a minute and change to fit. Open the file, set your file names at the top and run it.
 
-## Table of Contents
+<p align="center"><img src="assets/readme/divider.svg" width="100%" alt=""/></p>
 
-- [Introduction](#introduction)
-- [Getting Started](#getting-started)
-- [Usage](#usage)
-- [Issues and Support](#issues-and-support)
-- [Contributions](#contributions)
-- [Credits](#credits)
-- [License](#license)
+## The scripts
 
-## Introduction
+| Script | What it does | Install |
+|---|---|---|
+| [PDF Merger](Projects/PDF%20Merger) | Joins several PDFs into one | `pip install PyPDF2` |
+| [Image Resizer](Projects/Image%20Resizer) | Scales an image by a percentage | `pip install opencv-python` |
 
-This repository aims to provide a comprehensive set of Python projects covering a variety of topics and complexities. Each project is documented and includes clear instructions to help you understand and use the code effectively.
-
-
-## Getting Started
-
-To get started with any of the projects, clone the repository and navigate to the project directory:
+## Run it
 
 ```bash
-git clone https://github.com/S4lmankhan/python-projects.git
-cd python-projects/project-directory
+git clone https://github.com/codewithsalty/Python-Projects.git
+cd Python-Projects
+python "Projects/PDF Merger/PDFmerger.py"
+python "Projects/Image Resizer/imageResizer.py"
 ```
 
-Each project directory contains a detailed README file with instructions on how to set up and run the project.
+Got a script that belongs here? Open a pull request.
 
-## Usage
+<p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python, PyPDF2, OpenCV"/></p>
 
-These projects are provided under the MIT License, allowing you to freely use, modify, and distribute them. We encourage you to explore, learn, and build upon these projects. Please remember to give appropriate credit when using the code in your own projects.
+<br/>
 
-## Issues and Support
+<p align="center"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></p>
 
-If you encounter any issues or have questions, please don't hesitate to reach out. You can contact me directly on Instagram: [CodeWithSalty](https://www.instagram.com/CodeWithSalty). Your feedback and queries are important, and I will do my best to assist you.
-
-## Contributions
-
-We welcome contributions from the community! If you have a project you'd like to add or improvements to suggest, please fork the repository and submit a pull request. Contributions help us grow and provide even more value to users.
-
-## Credits
-
-This repository is maintained by [Salman Khan](https://github.com/S4lmankhan). If you find these projects useful, please give credit where it's due. Your support and recognition help drive the continuous improvement of this repository.
-
-## License
-
-This repository is licensed under the MIT License.
-
----
+<p align="center">
+  <a href="https://github.com/codewithsalty">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> &nbsp;·&nbsp; <a href="https://salman-khan.dev">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:codewithsalty@gmail.com">Email</a>
+</p>
